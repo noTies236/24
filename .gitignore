@@ -1,0 +1,10 @@
+# Ignorar arquivos temporários do Visual Studio
+.vs/
+*.vcxproj.user
+*.obj
+*.pdb
+*.idb
+*.log
+*.tlog
+*.ipch
+*.db
